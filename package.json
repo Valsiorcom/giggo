@@ -1,0 +1,22 @@
+{
+  "name": "workli-pro",
+  "version": "1.0.0",
+  "description": "Tony · Notes — Bilingual static personal blog. workli.pro",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "serve": "npx serve . -p 3000",
+    "preview": "python3 -m http.server 3000"
+  },
+  "keywords": [
+    "static-site",
+    "personal-blog",
+    "bilingual",
+    "minimalist"
+  ],
+  "author": "Tony",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

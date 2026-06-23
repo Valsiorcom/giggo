@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Legacy React build artifacts
+dist/
+legacy/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env.local
+.env.*.local
+
+# Deployment
+.vercel
+.netlify
